@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>lcgm</title>
+  <link rel="stylesheet" href="stylesheets/board.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="images/ash.png">
+
+<style>
+  /* ---- loader ---- */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+#loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader-logo {
+  width: 80px;
+  height: 80px;
+  /* animation:spin 15s ease-in-out infinite; */
+  animation-name: myAnimation;
+  animation-duration: 3s;
+  animation-timing-function: ease-out;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: none;
+  animation-play-state: running;
+}
+
+/* @keyframes spin {
+  0%   { transform: rotate(0deg) scale(1); }
+  50%  { transform: rotate(180deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+} */
+ @keyframes myAnimation {
+  from {
+    transform: translateY(20px) scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px) scale(1);
+    opacity: 1;
+  }
+}
+
+/* .animated-element {
+  animation-name: myAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: none;
+  animation-play-state: running;
+} */
+</style>
+</head>
+<body>
+<div id="loader">
+  <img src="icons/ash.svg" alt="logo" class="loader-logo">
+</div>
+  <nav>
+    <div class="navbar">
+      <img src="icons/ash.svg" alt="logo" class="logo">
+      <button class="nav-toggle" aria-label="Open menu" id="menubtn">
+        <svg viewBox="0 -960 960 960" width="28" height="28">
+          <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z" />
+        </svg>
+      </button>
+      <ul class="nav-links" id="navlinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Metro</a></li>
+        <li><a href="board.html">Board Members</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="index.html#vol">VOL</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+
+
+
+
+
+  <section class="org-section">
+  <div class="org-header fade-in">
+    
+    <h1>Board of Administration</h1>
+    <p class="org-sub">The team of passionate individuals who are dedicated to leading our organization towards success. <br>Shaping the club's future with their expertise and dedication in various domains.</p>
+  </div>
+
+  <!-- level 1 -->
+  <div class="org-level">
+    <p class="level-label">President</p>
+    <div class="level-cards">
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshots/president.png" alt="" onerror="this.style.display='none'">
+          <div class="org-initials"></div>
+        </div>
+        <h3>Kaweetha Indumini</h3>
+        <p>President</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- level 2 -->
+  <div class="org-level">
+    <p class="level-label">Executive Board</p>
+    <div class="level-cards">
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials"></div>
+        </div>
+        <h3>Kashmira Jayaweera</h3>
+        <p>Secretary</p>
+      </div>
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">EF</div>
+        </div>
+        <h3>Kasuni Umayangana</h3>
+        <p>Vice President</p>
+      </div>
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">GH</div>
+        </div>
+        <h3>Saumya Sankalpa</h3>
+        <p>Vice President</p>
+      </div>
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">IJ</div>
+        </div>
+        <h3>Dewlini Dharmadasa</h3>
+        <p>Vice President</p>
+      </div>
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials"></div>
+        </div>
+        <h3>Niluja Delgoda</h3>
+        <p>Treasurer</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- level 3 -->
+  <div class="org-level">
+    <p class="level-label"></p>
+    <div class="level-cards">
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">KL</div>
+        </div>
+        <h3>Thiyesa Jayasundara</h3>
+        <p>Assistant Secretary</p>
+      </div>
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">MN</div>
+        </div>
+        <h3>Nikil Cygnet</h3>
+        <p>Assistant Treasurer</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- level 4 -->
+  <div class="org-level">
+    <p class="level-label">Director Board</p>
+    <div class="level-cards">
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">OP</div>
+        </div>
+        <h3>Thinuga Sesanda</h3>
+        <p>Director of IT</p>
+      </div>
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">QR</div>
+        </div>
+        <h3>Sanara Ganegoda</h3>
+        <p>Director of IR</p>
+      </div>
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">ST</div>
+        </div>
+        <h3>Dinuja Pawan</h3>
+        <p>Director of PR</p>
+      </div>
+      <div class="org-card fade-in">
+        <div class="org-photo">
+          <img src="images/headshot.jpg" alt="" onerror="this.style.display='none'">
+          <div class="org-initials">UV</div>
+        </div>
+        <h3>Kais Hamdan</h3>
+        <p>Director of Membership</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<footer class="footer">
+  <div class="footer-top">
+
+    <div class="footer-brand">
+      <img src="icons/ash.svg" alt="logo" class="footer-logo">
+      <p>Leo Club of Gampaha Metro | empowering youth, serving communities, building leaders.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="YouTube">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58a2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#2F4156"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Metro</a></li>
+        <li><a href="index.html#org">Board Members</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="index.html#vol">VOL</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 -960 960 960" fill="currentColor">
+          <path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-560q0-109-69.5-184.5T480-820q-101 0-170.5 75.5T240-560q0 71 59 162.5T480-186Z"/>
+        </svg>
+        Gampaha, Western Province, Sri Lanka
+      </p>
+      <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 -960 960 960" fill="currentColor">
+          <path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"/>
+        </svg>
+        lcgmd4@gmail.com
+      </p>
+      <p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 -960 960 960" fill="currentColor">
+          <path d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71.5T387-386q31 31 65 57.5t72 48.5l94-94q9-9 23.5-13.5T670-390l138 28q14 4 23 14.5t9 23.5v162q0 18-12 30t-30 12Z"/>
+        </svg>
+        +94 74 300 2321
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Leo Club of Gampaha Metro. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
